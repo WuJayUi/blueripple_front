@@ -1,0 +1,23 @@
+/* Home.css */
+.home-container {
+  display: flex;
+  flex-direction: column;       /* 垂直排列圖片、文字、按鈕 */
+  align-items: center;          /* 水平置中 */
+  justify-content: center;      /* 垂直置中 */
+  min-height: 100vh;            /* 讓容器高度等於視窗高度 */
+  text-align: center;           /* 標題文字置中 */
+  gap: 20px;                    /* 元素之間間距 */
+  background-color: #e0f0ff; /* 改深一點顏色 */
+}
+
+.home-image {
+  max-width: 80%;               /* 限制圖片大小，避免超出螢幕 */
+  height: auto;
+  border-radius: 10px;          /* 可選，美化圖片 */
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
